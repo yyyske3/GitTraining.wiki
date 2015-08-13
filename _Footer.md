@@ -1,1 +1,1 @@
-ふったー？
+[TOP](https://github.com/yyyske3/GitTraining/wiki)
